@@ -110,11 +110,11 @@ Giờ tính từ lúc bắt đầu buổi; theo tài liệu CS9 là 09:00–13:0
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai, "1 việc" là gì -->
-- Nguồn số liệu: <!-- Điền: "Dự án của nhóm" hoặc "Đề bài 1 · SổSạch" / "Đề bài 2 · ChấmNhanh" / "Đề bài 3 · ShopViết" -->
+- Họ và tên: Bùi Anh Dũng
+- Mã học viên: 2A202603687
+- Lớp: Track 1
+- Sản phẩm AI: ChấmNhanh hỗ trợ trung tâm ngoại ngữ chấm bài viết tiếng Anh. Một việc là chấm một bài dài 250–300 từ theo 4 tiêu chí và viết nhận xét cho học viên.
+- Nguồn số liệu: [Đề bài 2 · ChấmNhanh](docs/02-ba-de-gia-dinh.md#đề-2--chấmnhanh)
 
 | Phần | Ở đâu |
 |---|---|
